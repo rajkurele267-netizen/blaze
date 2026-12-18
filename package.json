@@ -1,0 +1,9 @@
+{
+	"name": "claimforge",
+	"private": true,
+	"scripts": {
+		"check:pipeline": "node scripts/check-pipeline.mjs",
+		"build": "pnpm --filter local-claim-forge build",
+		"typecheck": "pnpm --filter local-claim-forge typecheck"
+	}
+}

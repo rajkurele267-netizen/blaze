@@ -1,0 +1,1 @@
+import pi, {e} from'./pi.js';
